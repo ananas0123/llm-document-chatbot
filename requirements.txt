@@ -1,0 +1,6 @@
+# The demo runs on the Python standard library only — nothing to install.
+# Optional production upgrades (uncomment as needed):
+# sentence-transformers>=2.2   # local multilingual neural embeddings
+# faiss-cpu>=1.7               # vector index for larger corpora
+# fastapi>=0.110               # HTTP API / website widget backend
+# uvicorn>=0.29
